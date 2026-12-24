@@ -5,8 +5,10 @@
 [![reward](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/cryptokom-tech/exact-set-cover-benchmark/reward.svg)](https://make.fun/c/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
 
 Entry for the [make.fun](https://make.fun/c/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
-bounty **Exact Set Cover Benchmark (Python)** — find the exact minimum number
-of subsets covering `{0..U-1}` for every instance in a batch, as fast as possible.
+bounty **Exact Set Cover Benchmark (Python)** — see the
+[bounty page](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918).
+Find the exact minimum number of subsets covering `{0..U-1}` for every
+instance in a batch, as fast as possible.
 
 ## Usage
 
